@@ -1,1 +1,1 @@
-# Financial-Risk-Analysis
+In this project, I will use Financial Information available for a loan service provider and examine the Customer base, loan portfolio & performance and financial risk analysis on the dataset and visualize the different charts on different pages and format the visuals to make a clean dashboard.
